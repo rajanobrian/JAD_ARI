@@ -73,7 +73,7 @@ const JOBS = [
   {no:30, job:"Review Kebijakan dan Manual Manajemen Risiko",                         cat:"Adhoc",     cc:"cat-ad", pics:["NDI"], prio:"Q1", pl:"I·U", st:"on",   wl:3},
   {no:31, job:"Dev. Produk EGR-Electronic Gold Receipt (Equity)-konsep bisnis",             cat:"Support Project",     cc:"cat-sp", pics:["SSO","NDI"], prio:"Q2", pl:"I·NU", st:"on",   wl:3},
   {no:32, job:"Penyelesaian adm honorarium Komite Haircut dan KKPR",                                  cat:"Adhoc",     cc:"cat-ad", pics:["SSO"], prio:"Q1", pl:"I·U", st:"done",   wl:3},
-  {no:33, job:"Assessment Eligiblity Saham IPO as Collateral",                                  cat:"Adhoc",     cc:"cat-ad", pics:["BAI","SSO"], prio:"Q1", pl:"I·U", st:"done",   wl:3},
+  {no:33, job:"Assessment Eligiblity Saham IPO as Collateral",                                  cat:"Adhoc",     cc:"cat-ad", pics:["BAI","SSO"], prio:"Q1", pl:"I·U", st:"on",   wl:3},
   {no:34, job:"Laporan Crash Program SRO",                                  cat:"Adhoc",     cc:"cat-ad", pics:["SSO"], prio:"Q1", pl:"I·U", st:"done",   wl:2},
   {no:35, job:"IDX Terminal access for KPEI (by IDXSTI)",                              cat:"Adhoc",     cc:"cat-ad", pics:["SSO"], prio:"Q1", pl:"I·U", st:"done",   wl:2},
   {no:36, job:"Materi Strategis Risk Management System Roadmap (Razor & MRisk)",       cat:"Adhoc",     cc:"cat-ad", pics:["SSO","BAI"], prio:"Q1", pl:"I·U", st:"done",   wl:3},
