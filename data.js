@@ -41,17 +41,17 @@ const CATEGORY_CONFIG = [
 //   st    – status: "done" | "on"
 //   wl    – workload scale 1–5: 1 Ringan · 2 Sedang-Ringan · 3 Sedang · 4 Sedang-Berat · 5 Berat
 const JOBS = [
-  {no:1,  job:"Laporan & Analisa Stresstesting PM Nov-26",                            cat:"Operasional",         cc:"cat-op", pics:["BAI"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
-  {no:2,  job:"Laporan & Analisa Stresstesting PUVA Nov-26",                          cat:"Operasional",         cc:"cat-op", pics:["RFA"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
-  {no:3,  job:"Laporan dan Analisa Perhitungan KCCP PUVA Nov-26",                     cat:"Operasional",         cc:"cat-op", pics:["RFA"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
-  {no:4,  job:"Laporan & Analisa Backtesting PM Nov-26",                              cat:"Operasional",         cc:"cat-op", pics:["SSO"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
-  {no:5,  job:"Laporan & Analisa Backtesting PUVA Nov-26",                            cat:"Operasional",         cc:"cat-op", pics:["SSO"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
-  {no:6,  job:"Analisa Input dan Analisa Laporan Keuangan - Signifikan Nov-26",       cat:"Operasional",         cc:"cat-op", pics:["NDI"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
-  {no:7,  job:"Kalkulasi Haircut, Eligible SBL, Colldiss Nov-26",                     cat:"Operasional",         cc:"cat-op", pics:["NDI"],       prio:"Q1", pl:"I·U",  st:"done",   wl:5},
-  {no:8,  job:"Operational Weekly Report Analisa Risiko PM Nov-26 W1",                cat:"Operasional", cc:"cat-op", pics:["BAI"],       prio:"Q1", pl:"I·U", st:"done",   wl:4},
-  {no:9,  job:"Operational Weekly Report Analisa Risiko PM Nov-26 W2",                cat:"Operasional", cc:"cat-op", pics:["NDI"], prio:"Q2", pl:"I·NU", st:"done",   wl:4},
-  {no:10, job:"Operational Weekly Report Analisa Risiko PM Nov-26 W3",                cat:"Operasional", cc:"cat-op", pics:["RFA"], prio:"Q2", pl:"I·NU", st:"done",   wl:4},
-  {no:11, job:"Operational Weekly Report Analisa Risiko PM Nov-26 W4",                cat:"Operasional", cc:"cat-op", pics:["SSO"], prio:"Q2", pl:"I·NU", st:"done",   wl:4},
+  {no:1,  job:"Laporan & Analisa Stresstesting PM Dec-26",                            cat:"Operasional",         cc:"cat-op", pics:["BAI"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
+  {no:2,  job:"Laporan & Analisa Stresstesting PUVA Dec-26",                          cat:"Operasional",         cc:"cat-op", pics:["RFA"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
+  {no:3,  job:"Laporan dan Analisa Perhitungan KCCP PUVA Dec-26",                     cat:"Operasional",         cc:"cat-op", pics:["RFA"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
+  {no:4,  job:"Laporan & Analisa Backtesting PM Dec-26",                              cat:"Operasional",         cc:"cat-op", pics:["SSO"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
+  {no:5,  job:"Laporan & Analisa Backtesting PUVA Dec-26",                            cat:"Operasional",         cc:"cat-op", pics:["SSO"],       prio:"Q1", pl:"I·U",  st:"done", wl:4},
+  {no:6,  job:"Analisa Input dan Analisa Laporan Keuangan - Signifikan Dec-26",       cat:"Operasional",         cc:"cat-op", pics:["NDI"],       prio:"Q1", pl:"I·U",  st:"on", wl:4},
+  {no:7,  job:"Kalkulasi Haircut, Eligible SBL, Colldiss Dec-26",                     cat:"Operasional",         cc:"cat-op", pics:["NDI"],       prio:"Q1", pl:"I·U",  st:"on",   wl:5},
+  {no:8,  job:"Operational Weekly Report Analisa Risiko PM Dec-26 W1",                cat:"Operasional", cc:"cat-op", pics:["BAI"],       prio:"Q1", pl:"I·U", st:"done",   wl:4},
+  {no:9,  job:"Operational Weekly Report Analisa Risiko PM Dec-26 W2",                cat:"Operasional", cc:"cat-op", pics:["RFA"], prio:"Q2", pl:"I·NU", st:"on",   wl:4},
+  {no:10, job:"Operational Weekly Report Analisa Risiko PM Dec-26 W3",                cat:"Operasional", cc:"cat-op", pics:["SSO"], prio:"Q2", pl:"I·NU", st:"on",   wl:4},
+  {no:11, job:"Operational Weekly Report Analisa Risiko PM Dec-26 W4",                cat:"Operasional", cc:"cat-op", pics:["NDI"], prio:"Q2", pl:"I·NU", st:"on",   wl:4},
   {no:12, job:"Assessment Saham Not Eligible as Collateral",                          cat:"Kajian & Review",     cc:"cat-np", pics:["NDI","BAI"], prio:"Q1", pl:"I·U", st:"on",   wl:5},
   {no:13, job:"Kajian Impact Analysis Ticker Code (PSPP)",                            cat:"Kajian & Review",     cc:"cat-np", pics:["NDI"], prio:"Q1", pl:"I·U", st:"on",   wl:4},
   {no:14, job:"Pengembangan Produk UDR-Unit Depository Receipt (Equity)",             cat:"Support Project",     cc:"cat-sp", pics:["RFA","NDI"], prio:"Q2", pl:"I·NU", st:"on",   wl:3},
@@ -186,10 +186,10 @@ const RUNNING_TEXT =
   "SELAMAT PAGI ! ." +
   " ." +
   " ." +
-  "WELCOME TO November ." +
+  "WELCOME TO DECEMBER ." +
   " · " +
   " · " +
-  "YOK KEJAR SEMUA DEADLINE BIAR GA DEADLOCK ." +
+  "SIAP SIAP BANYAK DAR DER DOR Bulan Ini ." +
   " · " +
   " · " +
   "SEMANGAT SEMUANYA :) .";
